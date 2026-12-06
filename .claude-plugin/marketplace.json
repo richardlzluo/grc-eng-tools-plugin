@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "grc-eng-tools",
+  "owner": {
+    "name": "richardlzluo",
+    "url": "https://github.com/richardlzluo"
+  },
+  "metadata": {
+    "description": "Claude Code plugins that teach the agent to use GRC engineering CLIs correctly: compliance-trestle, c2p, OPA, conftest, oscal-cli, Lula, Checkov and Prowler.",
+    "version": "0.1.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": []
+}
