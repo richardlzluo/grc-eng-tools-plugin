@@ -10,5 +10,13 @@
     "version": "0.1.0",
     "pluginRoot": "./plugins"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "trestle",
+      "source": "./plugins/trestle",
+      "description": "compliance-trestle (OSCAL): workspaces, SSP/profile/catalog/component-definition authoring, tasks, governed docs, signing. Tested with trestle 5.2.1.",
+      "category": "compliance",
+      "keywords": ["oscal", "trestle", "ssp"]
+    }
+  ]
 }
