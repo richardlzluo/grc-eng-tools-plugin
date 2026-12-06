@@ -1,0 +1,13 @@
+{
+  "name": "c2pcli",
+  "description": "Teaches the agent to use c2pcli (Compliance-to-Policy Go): OSCAL component definitions/assessment plans to Kyverno and OCM policies, policy results to OSCAL Assessment Results, and compliance posture. Written against c2pcli 2.0.0-rc.1.",
+  "version": "0.1.0",
+  "author": {
+    "name": "richardlzluo",
+    "url": "https://github.com/richardlzluo"
+  },
+  "homepage": "https://github.com/richardlzluo/grc-eng-tools-plugin/tree/main/plugins/c2pcli",
+  "repository": "https://github.com/richardlzluo/grc-eng-tools-plugin",
+  "license": "MIT",
+  "keywords": ["oscal", "c2p", "c2pcli", "compliance-to-policy", "kyverno", "ocm", "policy-as-code", "grc"]
+}

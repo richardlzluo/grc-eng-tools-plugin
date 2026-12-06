@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 A Claude Code plugin marketplace (`grc-eng-tools`) with one plugin per GRC engineering CLI, plus an npx installer published to npm as `grc-eng-tools`.
 
 - `.claude-plugin/marketplace.json`: the marketplace catalog. Every plugin under `plugins/` must be listed here (with `source: "./plugins/<name>"`), or neither Claude Code nor the npx installer can see it.
-- `plugins/<name>/`: one plugin per tool (`trestle`, `c2p`, `opa`, `conftest`, `oscal-cli`, `lula`, `checkov`, `prowler`), plus `grc-router`, which helps the agent choose between them. `plugins/trestle` is the reference layout the others follow:
+- `plugins/<name>/`: one plugin per tool (`trestle`, `c2pcli`, `opa`, `conftest`, `oscal-cli`, `lula`, `checkov`, `prowler`), plus `grc-router`, which helps the agent choose between them. `plugins/trestle` is the reference layout the others follow:
   - `.claude-plugin/plugin.json` and a `README.md`.
   - `skills/<tool>/SKILL.md`: the core rules and workflows, kept short because it loads on every invocation.
   - `skills/<tool>/references/*.md`: the full flag reference and in-depth guides, read on demand.
@@ -39,5 +39,7 @@ To smoke-test a skill end to end, run headless Claude with the plugin in a scrat
 
 - **Python tools** each have their own venv under the gitignored `.venv/tools/<tool>/`, linked into `.venv/bin/`. They can't share one environment: compliance-to-policy pins `compliance-trestle~=3.3`, while the trestle skill targets 5.x. The venvs use Python 3.12, because 3.15 can't build trestle's dependencies.
 - **oscal-cli** (3.2.0, from the metaschema-framework build) and **lula** (Lula 1, v0.16.0) live in `~/.local/bin`.
+- **c2pcli** (the Go CLI from compliance-to-policy-go, 2.0.0-rc.1) is linked from `~/.local/bin`. Its Kyverno and OCM plugins are in `~/.local/opt/c2p-2.0.0-rc.1/c2p-plugins`; the release shipped them with wrong manifest sha256 values, which were corrected locally.
+- **Upstream source:** when docs and behaviour disagree, read the source. Some c2p error messages come from oscal-sdk-go rather than c2p-go.
 - **conftest** comes from Homebrew; **opa** was already installed.
 - **Capturing help:** for argparse CLIs, dump the full `--help` tree and diff it whenever the tool version changes.

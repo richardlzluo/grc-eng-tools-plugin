@@ -8,7 +8,7 @@ A Claude Code plugin marketplace that teaches the coding agent to use GRC engine
 |---|---|---|
 | `grc-router` | — | Helps the agent pick the right tool for a GRC task |
 | `trestle` | [compliance-trestle](https://github.com/oscal-compass/compliance-trestle) | OSCAL catalogs, profiles, component definitions, SSPs; markdown authoring |
-| `c2p` | [compliance-to-policy](https://github.com/oscal-compass/compliance-to-policy) | OSCAL component definitions → OPA/Kyverno policies; results → OSCAL assessment results |
+| `c2pcli` | [c2pcli / compliance-to-policy-go](https://github.com/oscal-compass/compliance-to-policy-go) | OSCAL component definitions → Kyverno/OCM policies; results → OSCAL assessment results and compliance posture |
 | `opa` | [Open Policy Agent](https://www.openpolicyagent.org/) | Evaluate, test, format and check Rego |
 | `conftest` | [conftest](https://www.conftest.dev/) | Rego checks on structured config (Terraform, Kubernetes, JSON/YAML) |
 | `oscal-cli` | [NIST oscal-cli](https://github.com/usnistgov/oscal-cli) | Validate and convert OSCAL documents |
@@ -16,7 +16,7 @@ A Claude Code plugin marketplace that teaches the coding agent to use GRC engine
 | `checkov` | [Checkov](https://www.checkov.io/) | Infrastructure-as-code scanning |
 | `prowler` | [Prowler](https://prowler.com/) | Cloud posture checks with compliance-framework mappings |
 
-Status: `trestle` is available. The other plugins are added to the marketplace as they are built.
+Status: `trestle` and `c2pcli` are available. The other plugins are added to the marketplace as they are built.
 
 ## Install
 
