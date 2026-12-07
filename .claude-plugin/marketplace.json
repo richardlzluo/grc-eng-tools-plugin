@@ -45,6 +45,13 @@
       "description": "oscal-cli (metaschema-framework): validate OSCAL documents with correct exit codes and import handling, external Metaschema constraints, SARIF for CI, safe JSON/XML/YAML conversion, profile resolution, Metapath. Tested with oscal-cli 3.2.0.",
       "category": "compliance",
       "keywords": ["oscal", "oscal-cli", "validation", "sarif"]
+    },
+    {
+      "name": "lula",
+      "source": "./plugins/lula",
+      "description": "Lula 1: write and test Lula Validations (kubernetes/api/file domains, OPA or Kyverno), link them to OSCAL controls, produce assessment results, gate CI on a compliance threshold, generate components/profiles/SSPs. Tested with Lula v0.16.0.",
+      "category": "compliance",
+      "keywords": ["lula", "oscal", "compliance-as-code", "assessment-results"]
     }
   ]
 }
