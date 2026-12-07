@@ -52,6 +52,13 @@
       "description": "Lula 1: write and test Lula Validations (kubernetes/api/file domains, OPA or Kyverno), link them to OSCAL controls, produce assessment results, gate CI on a compliance threshold, generate components/profiles/SSPs. Tested with Lula v0.16.0.",
       "category": "compliance",
       "keywords": ["lula", "oscal", "compliance-as-code", "assessment-results"]
+    },
+    {
+      "name": "checkov",
+      "source": "./plugins/checkov",
+      "description": "Checkov: scan Terraform/plan JSON, CloudFormation, Kubernetes, Helm, Kustomize, Dockerfiles and pipelines; exit-code gates that work without an API key, SARIF/JSON/JUnit output, suppressions with reasons, baselines, custom YAML/Python policies with control IDs. Tested with Checkov 3.4.14.",
+      "category": "compliance",
+      "keywords": ["checkov", "iac", "terraform", "policy-as-code"]
     }
   ]
 }
