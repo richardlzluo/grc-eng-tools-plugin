@@ -6,8 +6,8 @@
     "name": "richardlzluo",
     "url": "https://github.com/richardlzluo"
   },
-  "homepage": "https://github.com/richardlzluo/grc-eng-tools-plugin/tree/main/plugins/c2pcli",
-  "repository": "https://github.com/richardlzluo/grc-eng-tools-plugin",
+  "homepage": "https://github.com/richardlzluo/grc-engineering-tools/tree/main/plugins/c2pcli",
+  "repository": "https://github.com/richardlzluo/grc-engineering-tools",
   "license": "MIT",
   "keywords": ["oscal", "c2p", "c2pcli", "compliance-to-policy", "kyverno", "ocm", "policy-as-code", "grc"]
 }

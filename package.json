@@ -1,10 +1,10 @@
 {
-  "name": "grc-eng-tools",
+  "name": "grc-engineering-tools",
   "version": "0.1.0",
-  "description": "Installer for the grc-eng-tools Claude Code plugin marketplace (trestle, c2p, opa, conftest, oscal-cli, lula, checkov, prowler).",
+  "description": "Installer for the grc-engineering-tools Claude Code plugin marketplace (trestle, c2p, opa, conftest, oscal-cli, lula, checkov, prowler).",
   "type": "module",
   "bin": {
-    "grc-eng-tools": "bin/grc-eng-tools.js"
+    "grc-engineering-tools": "bin/grc-engineering-tools.js"
   },
   "files": [
     "bin/",
@@ -18,7 +18,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/richardlzluo/grc-eng-tools-plugin.git"
+    "url": "git+https://github.com/richardlzluo/grc-engineering-tools.git"
   },
   "keywords": ["claude-code", "plugin", "grc", "compliance", "oscal", "opa", "trestle"],
   "license": "MIT"

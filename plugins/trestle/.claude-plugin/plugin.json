@@ -6,8 +6,8 @@
     "name": "richardlzluo",
     "url": "https://github.com/richardlzluo"
   },
-  "homepage": "https://github.com/richardlzluo/grc-eng-tools-plugin/tree/main/plugins/trestle",
-  "repository": "https://github.com/richardlzluo/grc-eng-tools-plugin",
+  "homepage": "https://github.com/richardlzluo/grc-engineering-tools/tree/main/plugins/trestle",
+  "repository": "https://github.com/richardlzluo/grc-engineering-tools",
   "license": "MIT",
   "keywords": ["oscal", "trestle", "compliance-trestle", "ssp", "nist-800-53", "grc"]
 }

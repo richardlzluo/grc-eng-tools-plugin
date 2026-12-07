@@ -1,4 +1,4 @@
-# grc-eng-tools
+# grc-engineering-tools
 
 A Claude Code plugin marketplace that teaches the coding agent to use GRC engineering command-line tools correctly. Each tool is its own plugin, so you install only what you need.
 
@@ -23,16 +23,16 @@ Status: `trestle` and `c2pcli` are available. The other plugins are added to the
 With npx:
 
 ```bash
-npx grc-eng-tools list
-npx grc-eng-tools install trestle opa          # pick plugins
-npx grc-eng-tools install --all --scope project
+npx grc-engineering-tools list
+npx grc-engineering-tools install trestle opa          # pick plugins
+npx grc-engineering-tools install --all --scope project
 ```
 
 Or inside Claude Code:
 
 ```
-/plugin marketplace add richardlzluo/grc-eng-tools-plugin
-/plugin install trestle@grc-eng-tools
+/plugin marketplace add richardlzluo/grc-engineering-tools
+/plugin install trestle@grc-engineering-tools
 ```
 
 The plugins teach the agent how to use the tools; they don't install the tools themselves.
