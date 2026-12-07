@@ -1,0 +1,13 @@
+{
+  "name": "conftest",
+  "description": "Teaches the agent to use conftest: write Rego deny/warn/violation rules for Terraform, Kubernetes, Dockerfiles and other structured config, test files with the right namespaces and exit codes, add exceptions, unit-test policies with `conftest verify` and parse_config, emit JSON/SARIF/JUnit/GitHub results, and share policies with pull/push. Written against conftest 0.71.1.",
+  "version": "0.1.0",
+  "author": {
+    "name": "richardlzluo",
+    "url": "https://github.com/richardlzluo"
+  },
+  "homepage": "https://github.com/richardlzluo/grc-engineering-tools/tree/main/plugins/conftest",
+  "repository": "https://github.com/richardlzluo/grc-engineering-tools",
+  "license": "MIT",
+  "keywords": ["conftest", "rego", "opa", "policy-as-code", "terraform", "kubernetes", "compliance", "grc"]
+}
