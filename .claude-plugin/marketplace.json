@@ -31,6 +31,13 @@
       "description": "Open Policy Agent: Rego v1 compliance policies, eval/exec gates with correct exit codes, tests with coverage, check/fmt/v0 migration, schemas, bundles. Tested with OPA 1.21.4.",
       "category": "compliance",
       "keywords": ["opa", "rego", "policy-as-code"]
+    },
+    {
+      "name": "conftest",
+      "source": "./plugins/conftest",
+      "description": "conftest: Rego deny/warn rules for Terraform, Kubernetes, Dockerfiles and other config, namespaces, exceptions, verify with parse_config, CI exit codes and JSON/SARIF/JUnit output, pull/push. Tested with conftest 0.71.1.",
+      "category": "compliance",
+      "keywords": ["conftest", "rego", "policy-as-code", "iac"]
     }
   ]
 }
