@@ -24,6 +24,13 @@
       "description": "c2pcli (Compliance-to-Policy Go): OSCAL to Kyverno/OCM policies, policy results to OSCAL Assessment Results, compliance posture. Tested with c2pcli 2.0.0-rc.1.",
       "category": "compliance",
       "keywords": ["oscal", "c2p", "kyverno", "ocm"]
+    },
+    {
+      "name": "opa",
+      "source": "./plugins/opa",
+      "description": "Open Policy Agent: Rego v1 compliance policies, eval/exec gates with correct exit codes, tests with coverage, check/fmt/v0 migration, schemas, bundles. Tested with OPA 1.21.4.",
+      "category": "compliance",
+      "keywords": ["opa", "rego", "policy-as-code"]
     }
   ]
 }
