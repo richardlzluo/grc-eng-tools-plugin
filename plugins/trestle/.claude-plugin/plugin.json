@@ -1,0 +1,13 @@
+{
+  "name": "trestle",
+  "description": "Teaches the agent to use compliance-trestle (OSCAL workspaces, SSP/profile/catalog/component-definition markdown authoring, transformer tasks, governed docs, signing). Written against trestle 5.2.1 / OSCAL 1.2.1.",
+  "version": "0.1.0",
+  "author": {
+    "name": "richardlzluo",
+    "url": "https://github.com/richardlzluo"
+  },
+  "homepage": "https://github.com/richardlzluo/grc-eng-tools-plugin/tree/main/plugins/trestle",
+  "repository": "https://github.com/richardlzluo/grc-eng-tools-plugin",
+  "license": "MIT",
+  "keywords": ["oscal", "trestle", "compliance-trestle", "ssp", "nist-800-53", "grc"]
+}
