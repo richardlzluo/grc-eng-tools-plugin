@@ -1,0 +1,13 @@
+{
+  "name": "checkov",
+  "description": "Teaches the agent to use Checkov: scan Terraform (HCL and plan JSON), CloudFormation, Kubernetes, Helm, Kustomize, Dockerfiles and CI pipelines with the right frameworks and paths, gate CI on correct exit codes (ID-based gates without an API key), write JSON/SARIF/JUnit to the right place, suppress findings with reasons, use baselines, and write custom YAML/Python policies that carry control IDs. Written against Checkov 3.4.14.",
+  "version": "0.1.0",
+  "author": {
+    "name": "richardlzluo",
+    "url": "https://github.com/richardlzluo"
+  },
+  "homepage": "https://github.com/richardlzluo/grc-engineering-tools/tree/main/plugins/checkov",
+  "repository": "https://github.com/richardlzluo/grc-engineering-tools",
+  "license": "MIT",
+  "keywords": ["checkov", "iac", "terraform", "kubernetes", "cloudformation", "policy-as-code", "compliance", "grc"]
+}
