@@ -1,0 +1,13 @@
+{
+  "name": "opa",
+  "description": "Teaches the agent to use Open Policy Agent (the `opa` CLI): write Rego v1 compliance policies, evaluate them against JSON/YAML evidence, unit-test with coverage, gate CI with the right exit codes, check/format/migrate v0 Rego, and build bundles. Written against OPA 1.21.4.",
+  "version": "0.1.0",
+  "author": {
+    "name": "richardlzluo",
+    "url": "https://github.com/richardlzluo"
+  },
+  "homepage": "https://github.com/richardlzluo/grc-engineering-tools/tree/main/plugins/opa",
+  "repository": "https://github.com/richardlzluo/grc-engineering-tools",
+  "license": "MIT",
+  "keywords": ["opa", "rego", "open-policy-agent", "policy-as-code", "compliance", "grc"]
+}
