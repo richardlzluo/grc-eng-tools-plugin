@@ -1,0 +1,13 @@
+{
+  "name": "oscal-cli",
+  "description": "Teaches the agent to use oscal-cli (metaschema-framework OSCAL CLI): validate OSCAL catalogs, profiles, component definitions, SSPs, assessment plans/results and POA&Ms with the right exit-code handling, make imports resolvable, add organization rules as external Metaschema constraints, emit SARIF for CI, convert JSON/XML/YAML safely, resolve profiles into catalogs, and query documents with Metapath. Written against oscal-cli 3.2.0.",
+  "version": "0.1.0",
+  "author": {
+    "name": "richardlzluo",
+    "url": "https://github.com/richardlzluo"
+  },
+  "homepage": "https://github.com/richardlzluo/grc-engineering-tools/tree/main/plugins/oscal-cli",
+  "repository": "https://github.com/richardlzluo/grc-engineering-tools",
+  "license": "MIT",
+  "keywords": ["oscal", "oscal-cli", "metaschema", "validation", "sarif", "profile-resolution", "compliance", "grc"]
+}

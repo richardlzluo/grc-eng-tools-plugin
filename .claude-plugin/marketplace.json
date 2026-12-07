@@ -38,6 +38,13 @@
       "description": "conftest: Rego deny/warn rules for Terraform, Kubernetes, Dockerfiles and other config, namespaces, exceptions, verify with parse_config, CI exit codes and JSON/SARIF/JUnit output, pull/push. Tested with conftest 0.71.1.",
       "category": "compliance",
       "keywords": ["conftest", "rego", "policy-as-code", "iac"]
+    },
+    {
+      "name": "oscal-cli",
+      "source": "./plugins/oscal-cli",
+      "description": "oscal-cli (metaschema-framework): validate OSCAL documents with correct exit codes and import handling, external Metaschema constraints, SARIF for CI, safe JSON/XML/YAML conversion, profile resolution, Metapath. Tested with oscal-cli 3.2.0.",
+      "category": "compliance",
+      "keywords": ["oscal", "oscal-cli", "validation", "sarif"]
     }
   ]
 }
