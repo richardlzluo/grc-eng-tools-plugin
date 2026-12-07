@@ -1,0 +1,13 @@
+{
+  "name": "lula",
+  "description": "Teaches the agent to use Lula (Lula 1, defenseunicorns): write and test Lula Validations (kubernetes, api and file domains with OPA Rego or Kyverno policies), link them to controls in OSCAL component definitions, produce OSCAL assessment results with lula validate, gate CI on a compliance threshold with lula evaluate, and generate components, profiles and SSPs. Written against Lula v0.16.0.",
+  "version": "0.1.0",
+  "author": {
+    "name": "richardlzluo",
+    "url": "https://github.com/richardlzluo"
+  },
+  "homepage": "https://github.com/richardlzluo/grc-engineering-tools/tree/main/plugins/lula",
+  "repository": "https://github.com/richardlzluo/grc-engineering-tools",
+  "license": "MIT",
+  "keywords": ["lula", "oscal", "compliance-as-code", "assessment-results", "rego", "kyverno", "kubernetes", "grc"]
+}

@@ -12,11 +12,11 @@ A Claude Code plugin marketplace that teaches the coding agent to use GRC engine
 | `opa` | [Open Policy Agent](https://www.openpolicyagent.org/) | Evaluate, test, format and check Rego |
 | `conftest` | [conftest](https://www.conftest.dev/) | Rego checks on structured config (Terraform, Kubernetes, JSON/YAML) |
 | `oscal-cli` | [oscal-cli](https://github.com/metaschema-framework/oscal-cli) | Validate, convert and resolve OSCAL documents; custom constraints and SARIF |
-| `lula` | [Lula 1](https://github.com/defenseunicorns-labs/lula1) | Validate controls against evidence; OSCAL assessment results |
+| `lula` | [Lula 1](https://github.com/defenseunicorns-labs/lula1) | Prove controls with automated evidence (Kubernetes, APIs, config files); OSCAL assessment results and CI threshold gates |
 | `checkov` | [Checkov](https://www.checkov.io/) | Infrastructure-as-code scanning |
 | `prowler` | [Prowler](https://prowler.com/) | Cloud posture checks with compliance-framework mappings |
 
-Status: `trestle`, `c2pcli`, `opa`, `conftest` and `oscal-cli` are available. The other plugins are added to the marketplace as they are built.
+Status: `trestle`, `c2pcli`, `opa`, `conftest`, `oscal-cli` and `lula` are available. The other plugins are added to the marketplace as they are built.
 
 ## Install
 
