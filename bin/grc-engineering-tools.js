@@ -1,13 +1,13 @@
 #!/usr/bin/env node
-// Installer for the grc-eng-tools Claude Code marketplace.
+// Installer for the grc-engineering-tools Claude Code marketplace.
 // Wraps `claude plugin marketplace add` and `claude plugin install` so each
-// plugin can be installed on its own: npx grc-eng-tools install trestle opa
+// plugin can be installed on its own: npx grc-engineering-tools install trestle opa
 import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const MARKETPLACE_SOURCE = "richardlzluo/grc-eng-tools-plugin";
+const MARKETPLACE_SOURCE = "richardlzluo/grc-engineering-tools";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const manifest = JSON.parse(
   readFileSync(join(root, ".claude-plugin", "marketplace.json"), "utf8"),
@@ -15,7 +15,7 @@ const manifest = JSON.parse(
 const MARKETPLACE = manifest.name;
 const available = manifest.plugins.map((p) => p.name);
 
-const USAGE = `Usage: npx grc-eng-tools <command> [plugins...] [options]
+const USAGE = `Usage: npx grc-engineering-tools <command> [plugins...] [options]
 
 Commands:
   list                      Show the plugins in the marketplace
@@ -53,7 +53,7 @@ function claude(args) {
 function resolvePlugins(opts) {
   const names = opts.all ? available : opts.plugins;
   if (names.length === 0) {
-    console.error("Name at least one plugin, or pass --all. See `npx grc-eng-tools list`.");
+    console.error("Name at least one plugin, or pass --all. See `npx grc-engineering-tools list`.");
     process.exit(2);
   }
   const unknown = names.filter((n) => !available.includes(n));

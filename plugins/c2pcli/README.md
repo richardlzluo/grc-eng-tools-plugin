@@ -30,8 +30,8 @@ The OCM `oscal2policy` step also needs the kustomize PolicyGenerator plugin.
 ## Install
 
 ```bash
-npx grc-eng-tools install c2pcli
+npx grc-engineering-tools install c2pcli
 # or, in Claude Code:
-/plugin marketplace add richardlzluo/grc-eng-tools-plugin
-/plugin install c2pcli@grc-eng-tools
+/plugin marketplace add richardlzluo/grc-engineering-tools
+/plugin install c2pcli@grc-engineering-tools
 ```

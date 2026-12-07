@@ -37,8 +37,8 @@ Don't install it in the same environment as `compliance-to-policy`. That package
 ## Install
 
 ```bash
-npx grc-eng-tools install trestle
+npx grc-engineering-tools install trestle
 # or, in Claude Code:
-/plugin marketplace add richardlzluo/grc-eng-tools-plugin
-/plugin install trestle@grc-eng-tools
+/plugin marketplace add richardlzluo/grc-engineering-tools
+/plugin install trestle@grc-engineering-tools
 ```

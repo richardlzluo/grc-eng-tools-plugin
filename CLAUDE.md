@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A Claude Code plugin marketplace (`grc-eng-tools`) with one plugin per GRC engineering CLI, plus an npx installer published to npm as `grc-eng-tools`.
+A Claude Code plugin marketplace (`grc-engineering-tools`) with one plugin per GRC engineering CLI, plus an npx installer published to npm as `grc-engineering-tools`.
 
 - `.claude-plugin/marketplace.json`: the marketplace catalog. Every plugin under `plugins/` must be listed here (with `source: "./plugins/<name>"`), or neither Claude Code nor the npx installer can see it.
 - `plugins/<name>/`: one plugin per tool (`trestle`, `c2pcli`, `opa`, `conftest`, `oscal-cli`, `lula`, `checkov`, `prowler`), plus `grc-router`, which helps the agent choose between them. `plugins/trestle` is the reference layout the others follow:
@@ -14,7 +14,7 @@ A Claude Code plugin marketplace (`grc-eng-tools`) with one plugin per GRC engin
   - `skills/<tool>/scripts/<tool>-env.sh`: a read-only probe that always exits 0 and reports the binary, version and project context.
   - Files inside a skill are referenced as `${CLAUDE_SKILL_DIR}/...`.
   - `allowed-tools` pre-approves only read-only commands.
-- `bin/grc-eng-tools.js`: dependency-free Node installer. It reads plugin names from `marketplace.json` and shells out to `claude plugin marketplace add richardlzluo/grc-eng-tools-plugin` and `claude plugin install <name>@grc-eng-tools --scope <scope>`.
+- `bin/grc-engineering-tools.js`: dependency-free Node installer. It reads plugin names from `marketplace.json` and shells out to `claude plugin marketplace add richardlzluo/grc-engineering-tools` and `claude plugin install <name>@grc-engineering-tools --scope <scope>`.
 
 ## Design rules
 
@@ -27,7 +27,7 @@ A Claude Code plugin marketplace (`grc-eng-tools`) with one plugin per GRC engin
 ```bash
 claude plugin validate .                    # validate marketplace + all plugins
 claude plugin validate plugins/<name>       # validate one plugin
-node bin/grc-eng-tools.js list              # exercise the installer locally
+node bin/grc-engineering-tools.js list              # exercise the installer locally
 claude --plugin-dir plugins/<name>          # try a plugin without installing it
 claude --plugin-dir plugins/<name> plugin details <name>   # skills found + token cost
 ```
